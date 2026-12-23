@@ -3,7 +3,7 @@ import IETF_RFC_8259
 public import Tagged
 
 extension Clever.Cloud {
-    public struct Deployment: Sendable, Equatable {
+    public struct Deployment: Sendable, Hashable {
         public let id: ID
         public let commit: Git.Object.ID
         public let state: State
