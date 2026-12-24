@@ -10,7 +10,7 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 - `.package(url: "https://github.com/rule-interfaces/clever-cloud", branch: "main")`
 - `.product(name: "Clever Cloud", package: "clever-cloud")`
-- `.product(name: "Clever Cloud Release", package: "clever-cloud")`
+- `.product(name: "Clever Cloud Release", package: "clever-cloud")`, which needs `traits: ["Release"]` on the `.package` line
 
 ## Products
 
